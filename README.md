@@ -1,2 +1,4 @@
-# LeadPulse-Dialer-v2
-CRM WEBSITE UPDATED
+# LeadPulse V2
+Open index.html in Chrome or Edge for local use. For installable PWA, serve on localhost (`python -m http.server 8000`) or HTTPS and open the served URL. Internet required for initial Excel/CSV libraries. Offline imports depend on cached libraries; browser storage is device/origin specific.
+
+Upload CSV, XLS or XLSX to create a new campaign. Switch or rename campaigns using the toolbar. Existing V1 browser data migrates when opened on the same origin. Export CSV or Excel to back up each campaign. Duplicate detection compares the last ten phone digits; verify shared family numbers. Attendance mode recognizes A/Absent in Attendance Status. Callback reminders are in-app only while open. Save Remark logs a call; drafts auto-save locally and are recorded in history. Daily target counts distinct leads with an explicitly saved call today in the current campaign. Previous/Next retains the original wrap behavior. Google Sheets sync is optional, campaign-specific, and unverified; only use with matching flat sheet row order (not raw attendance reports). No authentication or shared cloud database. Do not deploy private student data as static files. No real student data is included.
